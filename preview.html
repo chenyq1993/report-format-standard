@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>科研报告格式示例</title>
+<style>
+@page { size: letter; margin:16.51mm 17.78mm 15.24mm; }
+body{max-width:180mm;margin:24px auto;color:#000;background:#fff;font:11.5pt/1.25 "Times New Roman",FangSong,serif;}
+h1{font-size:19pt;text-align:center;font-weight:normal;border-bottom:1px solid #1764A0;padding-bottom:10px;}
+h2{font-size:14pt;margin-top:24px;break-after:avoid;}p{margin:0 0 5pt;}
+.subtitle{text-align:center;font-size:10.5pt;margin-bottom:24px;}
+table{border-collapse:collapse;width:100%;font-size:10pt;line-height:12pt;}td,th{border:0.5pt solid #D9D9D9;padding:3pt;text-align:left;}th{background:#EAEAEA;}tr{break-inside:avoid;}thead{display:table-header-group;}
+figure{margin:18px auto;break-inside:avoid;}img{width:100%;height:auto;}figcaption{font-size:10pt;margin-top:5pt;}math{font-family:"Times New Roman",serif;display:block;margin:12px auto;text-align:center;}
+footer{text-align:center;font-size:9pt;margin-top:24px;}
+@media screen{body{padding:24px;box-shadow:0 0 5px #ddd;}}@media print{body{max-width:none;margin:0;}}
+</style></head><body>
+<h1>科研报告与误差图表格式示例</h1>
+<p class="subtitle">单栏排版 · 仿宋中文 · Times New Roman西文</p>
+<h2>摘要</h2><p>本页展示正文、表格、公式和误差图的排版。图中的参考曲线与估计曲线均由简单数学函数构造，仅用于说明视觉样式，不代表实验结果。</p>
+<h2>1 方法与定义</h2><p>误差定义为估计量减去参考量。横坐标采用时间，纵坐标采用无量纲示例量；具体报告应替换为实际物理量及单位。</p>
+<math xmlns="http://www.w3.org/1998/Math/MathML"><mi>e</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><msub><mi>x</mi><mi>est</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>−</mo><msub><mi>x</mi><mi>ref</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo></math>
+<table><thead><tr><th>对象</th><th>颜色与线型</th><th>说明</th></tr></thead><tbody>
+<tr><td>参考量</td><td>黑色实线</td><td>明确参考来源与时间定义</td></tr>
+<tr><td>估计量</td><td>蓝色虚线</td><td>与参考量采用相同坐标和单位</td></tr>
+<tr><td>误差</td><td>红色实线</td><td>独立子图展示，保留正负号</td></tr></tbody></table>
+<h2>2 示例图</h2><figure><img src="figure-comparison.png" alt="上图为合成参考与估计曲线，下图为估计减参考的误差。"><figcaption>图1　通用对比与误差图。全部曲线为人工合成的版式示例，不作为实验或性能证据。</figcaption></figure>
+<footer>Report Format Standard · 示例</footer></body></html>

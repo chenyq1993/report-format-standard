@@ -1,0 +1,13 @@
+font.family: Times New Roman, FangSong
+font.size: 10.5
+axes.titlesize: 11
+axes.labelsize: 10.5
+legend.fontsize: 9
+axes.linewidth: 0.7
+lines.linewidth: 1.0
+axes.unicode_minus: False
+figure.facecolor: white
+axes.facecolor: white
+savefig.dpi: 300
+figure.constrained_layout.use: True
+pdf.fonttype: 42
